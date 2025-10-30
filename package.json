@@ -1,0 +1,17 @@
+{
+  "name": "electron_project",
+  "version": "1.0.0",
+  "description": "",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build:react": "cd client && npm run electron-build",
+    "build": "npm run build:react && electron-builder"
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "electron": "^26.2.1",
+    "electron-builder": "^24.6.4"
+  }
+}
